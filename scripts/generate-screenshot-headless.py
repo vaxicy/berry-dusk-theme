@@ -65,9 +65,7 @@ def main():
                align-items:center; color:#505050; font-size:14px; }
     .ntp .tr .r { width:20px; height:20px; border-radius:50%; background:__BR__; opacity:.6; }
     .logo { position:absolute; top:118px; left:50%; transform:translateX(-50%);
-            font-size:108px; font-weight:700; letter-spacing:-4px; }
-    .logo .b{color:#4285F4;} .logo .r{color:#EA4335;} .logo .y{color:#FBBC05;}
-    .logo .g{color:#34A853;} .logo .e{color:#EA4335;}
+            font-size:108px; font-weight:700; letter-spacing:-4px; color:__NT__; }
     .search { position:absolute; top:296px; left:50%; transform:translateX(-50%);
               width:640px; height:56px; background:#fff; border-radius:28px;
               display:flex; align-items:center; padding:0 26px; color:#888; font-size:17px;
@@ -108,8 +106,8 @@ def main():
       <div class="pill"><span class="fav"></span>Li Lin Huang</div>
     </div>
     <div class="ntp">
-      <div class="tr"><span>Gmail</span><span>Images</span><span class="r"></span><span class="r"></span></div>
-      <div class="logo"><span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="g">l</span><span class="e">e</span></div>
+      <div class="tr"><span>Gmail</span><span>Images</span></div>
+      <div class="logo">Google</div>
       <div class="search">Search Google</div>
       <div class="sc">
         <div class="item"><div class="circ">&#9654;</div><div class="lab">YouTube</div></div>
