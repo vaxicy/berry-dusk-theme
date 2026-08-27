@@ -65,7 +65,7 @@ def main():
                align-items:center; color:#505050; font-size:14px; }
     .ntp .tr .r { width:20px; height:20px; border-radius:50%; background:__BR__; opacity:.6; }
     .logo { position:absolute; top:118px; left:50%; transform:translateX(-50%);
-            font-size:108px; font-weight:700; letter-spacing:-4px; color:__NT__; }
+            font-size:108px; font-weight:700; letter-spacing:-4px; color:#E8B23D; }
     .search { position:absolute; top:296px; left:50%; transform:translateX(-50%);
               width:640px; height:56px; background:#fff; border-radius:28px;
               display:flex; align-items:center; padding:0 26px; color:#888; font-size:17px;
@@ -109,9 +109,6 @@ def main():
       <div class="tr"><span>Gmail</span><span>Images</span></div>
       <div class="logo">Google</div>
       <div class="search">Search Google</div>
-      <div class="sc">
-        <div class="item"><div class="circ">&#9654;</div><div class="lab">YouTube</div></div>
-      </div>
       <div class="customize">&#9998; Customize Chrome</div>
     </div>
     </body></html>"""
