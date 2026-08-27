@@ -1,6 +1,10 @@
-# Berry Dusk Theme
+<p align="center">
+  <img src="store-assets/icon.png" width="128" alt="Berry Dusk Theme icon">
+</p>
 
-A warm berry-inspired Chrome theme that wraps your browser in a soft raspberry-sunset palette — deep plum, gentle rose, coral pink, and creamy evening light.
+<h1 align="center">Berry Dusk Theme</h1>
+
+<p align="center">A warm berry-inspired Chrome theme that wraps your browser in a soft raspberry-sunset palette — deep plum, gentle rose, coral pink, and creamy evening light.</p>
 
 ## Overview
 
@@ -8,16 +12,16 @@ Berry Dusk is a color-based Chrome theme created for a cozy, slightly vintage du
 
 ## Design Concept
 
-The theme is built around four core colors:
+The theme is built around four core colors mapped to real browser UI regions:
 
-| Color | Hex | Role |
-|-------|-----|------|
-| Deep Berry | `#601D49` | Browser frame, inactive-tab text, deep accents |
-| Berry Rose | `#BD5579` | Buttons, omnibox focus, link accents |
-| Soft Coral Pink | `#EA9D9D` | Toolbar, omnibox border |
-| Warm Cream | `#FFF4D9` | Active tab, new-tab-page background, tab text on dark areas |
+| Color | Hex | Role in the browser |
+|-------|-----|---------------------|
+| Deep Berry | `#601D49` | Browser frame, tab background text, bookmark text, new-tab header, toolbar/omnibox icons |
+| Berry Rose | `#BD5579` | Buttons, control backgrounds, new-tab links, omnibox focus border |
+| Soft Coral Pink | `#EA9D9D` | Toolbar, omnibox border, background-tab tint |
+| Warm Cream | `#FFF4D9` | Active tab, new-tab-page background, omnibox background text |
 
-The visual hierarchy flows from Deep Berry at the frame, through Berry Rose and Soft Coral Pink, up to Warm Cream on the active tab — like a calm plum-colored evening sky fading into a warm sunset glow.
+The visual hierarchy flows from Deep Berry at the frame, through Berry Rose and Soft Coral Pink, up to Warm Cream on the active tab — like a calm plum-colored evening sky fading into a warm sunset glow. Text and icon colors are tuned per region so dark frames use creamy text while light toolbars use deep berry text, keeping clear contrast across tabs, bookmarks, and the address bar.
 
 ## Color Palette
 
@@ -28,11 +32,11 @@ The visual hierarchy flows from Deep Berry at the frame, through Berry Rose and 
 
 ## Features
 
-- Warm berry-inspired color palette
-- Cozy dusk aesthetic
-- Carefully balanced tab and toolbar contrast
-- Clean and distraction-free
-- Designed for comfortable everyday browsing
+- Warm berry-inspired color palette with a balanced berry-to-cream gradient
+- Cozy, slightly vintage dusk aesthetic — no wallpapers, no clutter
+- Carefully balanced tab and toolbar contrast for comfortable everyday reading
+- Clean and distraction-free new-tab page
+- Pure color theme: no scripts, no permissions, nothing collected
 
 ## Installation
 
@@ -45,17 +49,17 @@ The visual hierarchy flows from Deep Berry at the frame, through Berry Rose and 
 
 ### Chrome Web Store
 
-This theme can be packaged and published to the Chrome Web Store. Package the folder as a `.zip` (or use `chrome://extensions` → **Pack extension**) and upload it through the Chrome Web Store Developer Dashboard.
+Package the folder as a `.zip` (or use `chrome://extensions` → **Pack extension**) and upload it through the Chrome Web Store Developer Dashboard. The store listing uses the assets under `store-assets/` (icon, screenshots, and promo tiles).
 
 ## Files
 
 | File | Description |
 |------|-------------|
-| `manifest.json` | Chrome theme manifest (MV3) with inline theme config |
+| `manifest.json` | Chrome theme manifest (MV3) with inline `theme` config |
 | `store-assets/icon.png` | Chrome Web Store icon (128x128) |
-| `store-assets/screenshots/` | Store listing screenshots |
-| `store-assets/promo/` | Promo tiles for the Chrome Web Store |
-| `store-assets/store-description.txt` | Store listing description |
+| `store-assets/screenshots/en/` | Store listing screenshot (1280x800) |
+| `store-assets/promo/` | Promo tiles (440x280 and 1400x560) |
+| `store-assets/store-description.txt` | Store listing detailed description (English) |
 
 ## License
 
