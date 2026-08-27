@@ -1,0 +1,6 @@
+=== English Detailed Description ===
+Berry Dusk Theme is a warm, berry-inspired Chrome theme built around a soft raspberry-sunset palette. It wraps your browser in deep plum, gentle rose, coral pink, and creamy evening light, creating a cozy, slightly vintage dusk atmosphere that feels comfortable for everyday browsing.
+
+The theme uses a balanced gradient from Deep Berry (#601D49) on the browser frame, through Berry Rose (#BD5579) on buttons and accents, to Soft Coral Pink (#EA9D9D) on the toolbar, and Warm Cream (#FFF4D9) on the active tab and new-tab page. Text and icons are tuned for clear contrast across tabs, toolbar, bookmarks, and the address bar. No images, no wallpapers, no clutter — just a calm, elegant color mood.
+
+Perfect for anyone who loves warm nature-inspired palettes and wants a browser that feels soft and welcoming at the end of the day. Install Berry Dusk Theme to bring a touch of berry dusk to every tab.
